@@ -1,0 +1,966 @@
+{
+  "nodes": [
+    {
+      "name": "themes/demo-theme/style",
+      "size": 1458
+    },
+    {
+      "name": "widgets/add-layers/dist/runtime/widget",
+      "size": 6379
+    },
+    {
+      "name": "widgets/add-layers/dist/setting/setting",
+      "size": 4359
+    },
+    {
+      "name": "widgets/clustering/dist/runtime/widget",
+      "size": 7764
+    },
+    {
+      "name": "widgets/clustering/dist/setting/setting",
+      "size": 2757
+    },
+    {
+      "name": "widgets/control-the-widget-state/dist/runtime/widget",
+      "size": 11111
+    },
+    {
+      "name": "widgets/d3/dist/runtime/widget",
+      "size": 252859
+    },
+    {
+      "name": "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id",
+      "size": 2103
+    },
+    {
+      "name": "widgets/data-action-widgets/show-record-id/dist/runtime/widget",
+      "size": 2146
+    },
+    {
+      "name": "widgets/data-action-widgets/show-record-id/dist/data-actions/show-id",
+      "size": 1726
+    },
+    {
+      "name": "widgets/data-source-widgets/client-side-output/dist/runtime/widget",
+      "size": 6035
+    },
+    {
+      "name": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "size": 4869
+    },
+    {
+      "name": "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget",
+      "size": 6679
+    },
+    {
+      "name": "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting",
+      "size": 2710
+    },
+    {
+      "name": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget",
+      "size": 8413
+    },
+    {
+      "name": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting",
+      "size": 4072
+    },
+    {
+      "name": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget",
+      "size": 5711
+    },
+    {
+      "name": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/setting/setting",
+      "size": 1309
+    },
+    {
+      "name": "widgets/data-source-widgets/server-side-output/dist/runtime/widget",
+      "size": 5579
+    },
+    {
+      "name": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "size": 5198
+    },
+    {
+      "name": "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget",
+      "size": 8774
+    },
+    {
+      "name": "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting",
+      "size": 7738
+    },
+    {
+      "name": "widgets/demo/dist/runtime/widget",
+      "size": 6806
+    },
+    {
+      "name": "widgets/demo/dist/setting/setting",
+      "size": 3819
+    },
+    {
+      "name": "widgets/demo-function/dist/runtime/widget",
+      "size": 3309
+    },
+    {
+      "name": "widgets/demo-function/dist/setting/setting",
+      "size": 3593
+    },
+    {
+      "name": "widgets/editor/dist/runtime/widget",
+      "size": 4287
+    },
+    {
+      "name": "widgets/editor/dist/setting/setting",
+      "size": 3533
+    },
+    {
+      "name": "widgets/feature-layer-class/dist/runtime/widget",
+      "size": 9860
+    },
+    {
+      "name": "widgets/feature-layer-class/dist/setting/setting",
+      "size": 3747
+    },
+    {
+      "name": "widgets/feature-layer-function/dist/runtime/widget",
+      "size": 5223
+    },
+    {
+      "name": "widgets/feature-layer-function/dist/setting/setting",
+      "size": 3239
+    },
+    {
+      "name": "widgets/filter-feature-layer/dist/runtime/widget",
+      "size": 4902
+    },
+    {
+      "name": "widgets/filter-feature-layer/dist/setting/setting",
+      "size": 5093
+    },
+    {
+      "name": "widgets/get-map-coordinates-class/dist/runtime/widget",
+      "size": 5589
+    },
+    {
+      "name": "widgets/get-map-coordinates-class/dist/setting/setting",
+      "size": 5163
+    },
+    {
+      "name": "widgets/get-map-coordinates-function/dist/runtime/widget",
+      "size": 5189
+    },
+    {
+      "name": "widgets/get-map-coordinates-function/dist/setting/setting",
+      "size": 4794
+    },
+    {
+      "name": "widgets/jquery/dist/runtime/widget",
+      "size": 2560
+    },
+    {
+      "name": "widgets/js-api-widget/dist/runtime/widget",
+      "size": 5792
+    },
+    {
+      "name": "widgets/js-api-widget/dist/setting/setting",
+      "size": 2330
+    },
+    {
+      "name": "widgets/layout-widgets/dock/dist/runtime/widget",
+      "size": 25138
+    },
+    {
+      "name": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "size": 29301
+    },
+    {
+      "name": "widgets/layout-widgets/widget-with-layout/dist/runtime/widget",
+      "size": 3248
+    },
+    {
+      "name": "widgets/layout-widgets/widget-with-layout/dist/runtime/builder-support",
+      "size": 1116
+    },
+    {
+      "name": "widgets/listen-selection-change/dist/runtime/widget",
+      "size": 3594
+    },
+    {
+      "name": "widgets/listen-selection-change/dist/setting/setting",
+      "size": 2722
+    },
+    {
+      "name": "widgets/map-view/dist/runtime/widget",
+      "size": 4583
+    },
+    {
+      "name": "widgets/map-view/dist/setting/setting",
+      "size": 2656
+    },
+    {
+      "name": "widgets/message-subscriber/dist/runtime/widget",
+      "size": 4390
+    },
+    {
+      "name": "widgets/message-subscriber/dist/actions/query-action",
+      "size": 2513
+    },
+    {
+      "name": "widgets/message-subscriber/dist/actions/query-action-setting",
+      "size": 5742
+    },
+    {
+      "name": "widgets/message-subscriber/dist/setting/setting",
+      "size": 3036
+    },
+    {
+      "name": "widgets/react-data-grid/dist/runtime/widget",
+      "size": 103040
+    },
+    {
+      "name": "widgets/redux/dist/runtime/widget",
+      "size": 2533
+    },
+    {
+      "name": "widgets/redux/dist/extensions/my-store",
+      "size": 1883
+    },
+    {
+      "name": "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget",
+      "size": 6973
+    },
+    {
+      "name": "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget",
+      "size": 6973
+    },
+    {
+      "name": "widgets/share-code-widgets/share-code-entry/dist/runtime/widget",
+      "size": 1562
+    },
+    {
+      "name": "widgets/share-code-widgets/share-code-entry-dynamic/dist/runtime/widget",
+      "size": 1899
+    },
+    {
+      "name": "widgets/show-unit-tests/dist/runtime/widget",
+      "size": 2611
+    },
+    {
+      "name": "widgets/showextent/dist/runtime/widget",
+      "size": 3395
+    },
+    {
+      "name": "widgets/showextent/dist/setting/setting",
+      "size": 2798
+    },
+    {
+      "name": "widgets/translation/dist/extensions/translation",
+      "size": 2712
+    },
+    {
+      "name": "widgets/use-assets/dist/runtime/widget",
+      "size": 77804
+    },
+    {
+      "name": "widgets/use-expression/dist/runtime/widget",
+      "size": 3624
+    },
+    {
+      "name": "widgets/use-expression/dist/setting/setting",
+      "size": 3127
+    },
+    {
+      "name": "widgets/view-layers-toggle/dist/runtime/widget",
+      "size": 4705
+    },
+    {
+      "name": "widgets/view-layers-toggle/dist/setting/setting",
+      "size": 4126
+    },
+    {
+      "name": "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget",
+      "size": 2078
+    },
+    {
+      "name": "widgets/web-component-widgets/use-coding-components/dist/runtime/widget",
+      "size": 2988
+    },
+    {
+      "name": "widgets/web-component-widgets/use-coding-components/dist/setting/setting",
+      "size": 2055
+    },
+    {
+      "name": "widgets/web-component-widgets/use-map-components/dist/runtime/widget",
+      "size": 2679
+    },
+    {
+      "name": "widgets/web-component-widgets/use-map-components/dist/setting/setting",
+      "size": 1614
+    },
+    {
+      "name": "widgets/web-component-widgets/web-component/dist/runtime/widget",
+      "size": 3298
+    },
+    {
+      "name": "widgets/web-worker/dist/runtime/widget",
+      "size": 2307
+    },
+    {
+      "name": "widgets/shared-code/entry1",
+      "size": 1193
+    },
+    {
+      "name": "widgets/shared-code/entry2",
+      "size": 1193
+    }
+  ],
+  "links": [
+    {
+      "source": "widgets/add-layers/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/add-layers/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/add-layers/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/add-layers/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/add-layers/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/clustering/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/clustering/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/clustering/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/clustering/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/clustering/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/control-the-widget-state/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/control-the-widget-state/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/d3/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-action-widgets/show-record-id/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-action-widgets/show-record-id/dist/data-actions/show-id",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "target": "jimu-ui/advanced/sql-expression-builder"
+    },
+    {
+      "source": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+      "target": "jimu-ui/basic/sql-expression-runtime"
+    },
+    {
+      "source": "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "target": "jimu-ui/advanced/sql-expression-builder"
+    },
+    {
+      "source": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+      "target": "jimu-ui/basic/sql-expression-runtime"
+    },
+    {
+      "source": "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/demo/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/demo/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/demo/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/demo-function/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/demo-function/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/editor/dist/runtime/widget",
+      "target": "esri/widgets/Editor"
+    },
+    {
+      "source": "widgets/editor/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/editor/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/editor/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/editor/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/feature-layer-class/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/feature-layer-class/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/feature-layer-class/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/feature-layer-function/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/feature-layer-function/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/feature-layer-function/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/filter-feature-layer/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/filter-feature-layer/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/filter-feature-layer/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/filter-feature-layer/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/filter-feature-layer/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/get-map-coordinates-class/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-class/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-class/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-class/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-class/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/get-map-coordinates-function/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/jquery/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/runtime/widget",
+      "target": "esri/widgets/Legend"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/runtime/widget",
+      "target": "esri/widgets/Legend/LegendViewModel"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/js-api-widget/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/widget",
+      "target": "jimu-layouts/layout-builder"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/widget",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-for-builder/index"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-layouts/layout-builder"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-theme/index"
+    },
+    {
+      "source": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/layout-widgets/widget-with-layout/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/layout-widgets/widget-with-layout/dist/runtime/widget",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/layout-widgets/widget-with-layout/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/layout-widgets/widget-with-layout/dist/runtime/builder-support",
+      "target": "jimu-layouts/layout-builder"
+    },
+    {
+      "source": "widgets/listen-selection-change/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/listen-selection-change/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/listen-selection-change/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/listen-selection-change/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/map-view/dist/runtime/widget",
+      "target": "esri/geometry/Extent"
+    },
+    {
+      "source": "widgets/map-view/dist/runtime/widget",
+      "target": "esri/views/MapView"
+    },
+    {
+      "source": "widgets/map-view/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/map-view/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/map-view/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/map-view/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/runtime/widget",
+      "target": "esri/rest/support/Query"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/actions/query-action",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/actions/query-action-setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/actions/query-action-setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/actions/query-action-setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/message-subscriber/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/react-data-grid/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/react-data-grid/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/react-data-grid/dist/runtime/widget",
+      "target": "jimu-core/react-dom"
+    },
+    {
+      "source": "widgets/redux/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/redux/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/share-code-widgets/share-code-entry/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/share-code-widgets/share-code-entry/dist/runtime/widget",
+      "target": "widgets/shared-code/entry1"
+    },
+    {
+      "source": "widgets/share-code-widgets/share-code-entry-dynamic/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/show-unit-tests/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/showextent/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/showextent/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/showextent/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/showextent/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/translation/dist/extensions/translation",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/use-assets/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/use-assets/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/use-expression/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/use-expression/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/use-expression/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/use-expression/dist/setting/setting",
+      "target": "jimu-ui/advanced/expression-builder"
+    },
+    {
+      "source": "widgets/use-expression/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/view-layers-toggle/dist/runtime/widget",
+      "target": "esri/layers/FeatureLayer"
+    },
+    {
+      "source": "widgets/view-layers-toggle/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/view-layers-toggle/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/view-layers-toggle/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/view-layers-toggle/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget",
+      "target": "calcite-components/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-coding-components/dist/runtime/widget",
+      "target": "arcgis-coding-components/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-coding-components/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-coding-components/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-coding-components/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-map-components/dist/runtime/widget",
+      "target": "arcgis-map-components/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-map-components/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-map-components/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-map-components/dist/setting/setting",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/web-component-widgets/use-map-components/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/web-component-widgets/web-component/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/web-worker/dist/runtime/widget",
+      "target": "jimu-core/index"
+    }
+  ]
+}

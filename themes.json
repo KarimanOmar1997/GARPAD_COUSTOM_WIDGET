@@ -1,0 +1,23 @@
+{
+  "entrypoints": {
+    "themes/demo-theme/style": {
+      "chunks": [
+        {
+          "id": 995,
+          "names": [
+            "themes/demo-theme/style"
+          ],
+          "modules": [
+            "./your-extensions/themes/demo-theme/style.ts"
+          ]
+        }
+      ]
+    }
+  },
+  "chunks": [],
+  "errors": [],
+  "warnings": [],
+  "outputPath": "C:\\Users\\Administrator.GARPAD\\Desktop\\arcgis-experience-builder-1.18\\client\\dist",
+  "publicPath": "auto",
+  "version": "5.98.0"
+}

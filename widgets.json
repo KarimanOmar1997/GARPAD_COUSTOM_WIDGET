@@ -1,0 +1,1168 @@
+{
+  "entrypoints": {
+    "widgets/add-layers/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/add-layers/dist/runtime/widget",
+          "names": [
+            "widgets/add-layers/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/add-layers/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/add-layers/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/add-layers/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/add-layers/dist/setting/setting",
+          "names": [
+            "widgets/add-layers/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/add-layers/src/setting/setting.tsx",
+            "./your-extensions/widgets/add-layers/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/clustering/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/clustering/dist/runtime/widget",
+          "names": [
+            "widgets/clustering/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/clustering/src/runtime/assets/cluster.svg",
+            "./your-extensions/widgets/clustering/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/clustering/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/clustering/dist/setting/setting",
+          "names": [
+            "widgets/clustering/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/clustering/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/control-the-widget-state/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/control-the-widget-state/dist/runtime/widget",
+          "names": [
+            "widgets/control-the-widget-state/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/control-the-widget-state/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/control-the-widget-state/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/d3/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/d3/dist/runtime/widget",
+          "names": [
+            "widgets/d3/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/d3/src/runtime/lib/d3/d3.min.js",
+            "./your-extensions/widgets/d3/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id": {
+      "chunks": [
+        {
+          "id": "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id",
+          "names": [
+            "widgets/data-action-widgets/data-action-only/dist/data-actions/show-id"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-action-widgets/data-action-only/src/data-actions/show-id.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-action-widgets/show-record-id/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-action-widgets/show-record-id/dist/runtime/widget",
+          "names": [
+            "widgets/data-action-widgets/show-record-id/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-action-widgets/show-record-id/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-action-widgets/show-record-id/dist/data-actions/show-id": {
+      "chunks": [
+        {
+          "id": "widgets/data-action-widgets/show-record-id/dist/data-actions/show-id",
+          "names": [
+            "widgets/data-action-widgets/show-record-id/dist/data-actions/show-id"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-action-widgets/show-record-id/src/data-actions/show-id.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/client-side-output/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/client-side-output/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/client-side-output/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/client-side-output/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/client-side-output/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/client-side-output/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/client-side-output/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/client-side-output/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/how-to-use-fields/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/how-to-use-fields/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/how-to-use-fields/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/how-to-use-fields/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/output-data-source-without-original-data-sources/src/constants.ts",
+            "./your-extensions/widgets/data-source-widgets/output-data-source-without-original-data-sources/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/output-data-source-without-original-data-sources/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/output-data-source-without-original-data-sources/src/constants.ts",
+            "./your-extensions/widgets/data-source-widgets/output-data-source-without-original-data-sources/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/runtime-data-source-without-saving-to-config/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/runtime-data-source-without-saving-to-config/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/runtime-data-source-without-saving-to-config/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/server-side-output/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/server-side-output/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/server-side-output/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/server-side-output/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/server-side-output/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/server-side-output/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/server-side-output/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/server-side-output/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget",
+          "names": [
+            "widgets/data-source-widgets/statistic-client-side-output/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/statistic-client-side-output/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting",
+          "names": [
+            "widgets/data-source-widgets/statistic-client-side-output/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/data-source-widgets/statistic-client-side-output/src/config.ts",
+            "./your-extensions/widgets/data-source-widgets/statistic-client-side-output/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/demo/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/demo/dist/runtime/widget",
+          "names": [
+            "widgets/demo/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/demo/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/demo/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/demo/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/demo/dist/setting/setting",
+          "names": [
+            "widgets/demo/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/demo/src/setting/setting.tsx",
+            "./your-extensions/widgets/demo/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/demo-function/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/demo-function/dist/runtime/widget",
+          "names": [
+            "widgets/demo-function/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/demo-function/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/demo-function/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/demo-function/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/demo-function/dist/setting/setting",
+          "names": [
+            "widgets/demo-function/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/demo-function/src/setting/setting.tsx",
+            "./your-extensions/widgets/demo-function/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/editor/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/editor/dist/runtime/widget",
+          "names": [
+            "widgets/editor/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/editor/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/editor/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/editor/dist/setting/setting",
+          "names": [
+            "widgets/editor/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/editor/src/setting/setting.tsx",
+            "./your-extensions/widgets/editor/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/feature-layer-class/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/feature-layer-class/dist/runtime/widget",
+          "names": [
+            "widgets/feature-layer-class/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/feature-layer-class/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/feature-layer-class/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/feature-layer-class/dist/setting/setting",
+          "names": [
+            "widgets/feature-layer-class/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/feature-layer-class/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/feature-layer-function/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/feature-layer-function/dist/runtime/widget",
+          "names": [
+            "widgets/feature-layer-function/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/feature-layer-function/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/feature-layer-function/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/feature-layer-function/dist/setting/setting",
+          "names": [
+            "widgets/feature-layer-function/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/feature-layer-function/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/filter-feature-layer/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/filter-feature-layer/dist/runtime/widget",
+          "names": [
+            "widgets/filter-feature-layer/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/filter-feature-layer/src/runtime/assets/alert.svg",
+            "./your-extensions/widgets/filter-feature-layer/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/filter-feature-layer/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/filter-feature-layer/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/filter-feature-layer/dist/setting/setting",
+          "names": [
+            "widgets/filter-feature-layer/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/filter-feature-layer/src/setting/setting.tsx",
+            "./your-extensions/widgets/filter-feature-layer/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/get-map-coordinates-class/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/get-map-coordinates-class/dist/runtime/widget",
+          "names": [
+            "widgets/get-map-coordinates-class/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/get-map-coordinates-class/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/get-map-coordinates-class/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/get-map-coordinates-class/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/get-map-coordinates-class/dist/setting/setting",
+          "names": [
+            "widgets/get-map-coordinates-class/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/get-map-coordinates-class/src/setting/setting.tsx",
+            "./your-extensions/widgets/get-map-coordinates-class/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/get-map-coordinates-function/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/get-map-coordinates-function/dist/runtime/widget",
+          "names": [
+            "widgets/get-map-coordinates-function/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/get-map-coordinates-function/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/get-map-coordinates-function/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/get-map-coordinates-function/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/get-map-coordinates-function/dist/setting/setting",
+          "names": [
+            "widgets/get-map-coordinates-function/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/get-map-coordinates-function/src/setting/setting.tsx",
+            "./your-extensions/widgets/get-map-coordinates-function/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/jquery/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/jquery/dist/runtime/widget",
+          "names": [
+            "widgets/jquery/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/jquery/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/js-api-widget/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/js-api-widget/dist/runtime/widget",
+          "names": [
+            "widgets/js-api-widget/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/js-api-widget/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/js-api-widget/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/js-api-widget/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/js-api-widget/dist/setting/setting",
+          "names": [
+            "widgets/js-api-widget/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/js-api-widget/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/layout-widgets/dock/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/layout-widgets/dock/dist/runtime/widget",
+          "names": [
+            "widgets/layout-widgets/dock/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./jimu-icons/outlined/application/maximize.tsx",
+            "./jimu-icons/outlined/application/minimize.tsx",
+            "./jimu-icons/outlined/directional/down.tsx",
+            "./jimu-icons/outlined/directional/up.tsx",
+            "./jimu-icons/outlined/editor/minus.tsx",
+            "./jimu-icons/svg/outlined/application/maximize.svg",
+            "./jimu-icons/svg/outlined/application/minimize.svg",
+            "./jimu-icons/svg/outlined/directional/down.svg",
+            "./jimu-icons/svg/outlined/directional/up.svg",
+            "./jimu-icons/svg/outlined/editor/minus.svg",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/assets/icon.svg",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/common/item-title.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/common/panel.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/runtime/layout-item.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/runtime/layout.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/runtime/panel-item.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/layout-widgets/dock/dist/runtime/builder-support": {
+      "chunks": [
+        {
+          "id": "widgets/layout-widgets/dock/dist/runtime/builder-support",
+          "names": [
+            "widgets/layout-widgets/dock/dist/runtime/builder-support"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./jimu-icons/outlined/application/maximize.tsx",
+            "./jimu-icons/outlined/application/minimize.tsx",
+            "./jimu-icons/outlined/directional/down.tsx",
+            "./jimu-icons/outlined/directional/up.tsx",
+            "./jimu-icons/outlined/editor/minus.tsx",
+            "./jimu-icons/svg/outlined/application/maximize.svg",
+            "./jimu-icons/svg/outlined/application/minimize.svg",
+            "./jimu-icons/svg/outlined/directional/down.svg",
+            "./jimu-icons/svg/outlined/directional/up.svg",
+            "./jimu-icons/svg/outlined/editor/minus.svg",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/builder-support.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/builder/layout-item.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/builder/layout.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/builder/panel-item.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/common/item-title.tsx",
+            "./your-extensions/widgets/layout-widgets/dock/src/runtime/layout/common/panel.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/layout-widgets/widget-with-layout/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/layout-widgets/widget-with-layout/dist/runtime/widget",
+          "names": [
+            "widgets/layout-widgets/widget-with-layout/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/layout-widgets/widget-with-layout/src/runtime/assets/icon.svg",
+            "./your-extensions/widgets/layout-widgets/widget-with-layout/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/layout-widgets/widget-with-layout/dist/runtime/builder-support": {
+      "chunks": [
+        {
+          "id": "widgets/layout-widgets/widget-with-layout/dist/runtime/builder-support",
+          "names": [
+            "widgets/layout-widgets/widget-with-layout/dist/runtime/builder-support"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/layout-widgets/widget-with-layout/src/runtime/builder-support.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/listen-selection-change/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/listen-selection-change/dist/runtime/widget",
+          "names": [
+            "widgets/listen-selection-change/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/listen-selection-change/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/listen-selection-change/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/listen-selection-change/dist/setting/setting",
+          "names": [
+            "widgets/listen-selection-change/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/listen-selection-change/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/map-view/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/map-view/dist/runtime/widget",
+          "names": [
+            "widgets/map-view/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/map-view/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/map-view/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/map-view/dist/setting/setting",
+          "names": [
+            "widgets/map-view/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/map-view/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/message-subscriber/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/message-subscriber/dist/runtime/widget",
+          "names": [
+            "widgets/message-subscriber/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/message-subscriber/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/message-subscriber/dist/actions/query-action": {
+      "chunks": [
+        {
+          "id": "widgets/message-subscriber/dist/actions/query-action",
+          "names": [
+            "widgets/message-subscriber/dist/actions/query-action"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/message-subscriber/src/actions/query-action.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/message-subscriber/dist/actions/query-action-setting": {
+      "chunks": [
+        {
+          "id": "widgets/message-subscriber/dist/actions/query-action-setting",
+          "names": [
+            "widgets/message-subscriber/dist/actions/query-action-setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/message-subscriber/src/actions/query-action-setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/message-subscriber/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/message-subscriber/dist/setting/setting",
+          "names": [
+            "widgets/message-subscriber/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/message-subscriber/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/react-data-grid/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/react-data-grid/dist/runtime/widget",
+          "names": [
+            "widgets/react-data-grid/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./node_modules/clsx/dist/clsx.mjs",
+            "./node_modules/react-data-grid/lib/index.js",
+            "./node_modules/react/cjs/react-jsx-runtime.production.min.js",
+            "./node_modules/react/jsx-runtime.js",
+            "./your-extensions/widgets/react-data-grid/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/redux/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/redux/dist/runtime/widget",
+          "names": [
+            "widgets/redux/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/redux/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/redux/dist/extensions/my-store": {
+      "chunks": [
+        {
+          "id": "widgets/redux/dist/extensions/my-store",
+          "names": [
+            "widgets/redux/dist/extensions/my-store"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/redux/src/extensions/my-store.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget",
+          "names": [
+            "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/share-code-widgets/share-code-chunk/widget1/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget",
+          "names": [
+            "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/share-code-widgets/share-code-chunk/widget2/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/share-code-widgets/share-code-entry/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/share-code-widgets/share-code-entry/dist/runtime/widget",
+          "names": [
+            "widgets/share-code-widgets/share-code-entry/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/share-code-widgets/share-code-entry/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/share-code-widgets/share-code-entry-dynamic/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/share-code-widgets/share-code-entry-dynamic/dist/runtime/widget",
+          "names": [
+            "widgets/share-code-widgets/share-code-entry-dynamic/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/share-code-widgets/share-code-entry-dynamic/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/show-unit-tests/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/show-unit-tests/dist/runtime/widget",
+          "names": [
+            "widgets/show-unit-tests/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/show-unit-tests/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/showextent/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/showextent/dist/runtime/widget",
+          "names": [
+            "widgets/showextent/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/showextent/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/showextent/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/showextent/dist/setting/setting",
+          "names": [
+            "widgets/showextent/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/showextent/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/translation/dist/extensions/translation": {
+      "chunks": [
+        {
+          "id": "widgets/translation/dist/extensions/translation",
+          "names": [
+            "widgets/translation/dist/extensions/translation"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/translation/src/extensions/translation.ts",
+            "./your-extensions/widgets/translation/src/runtime/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/use-assets/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/use-assets/dist/runtime/widget",
+          "names": [
+            "widgets/use-assets/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/use-assets/src/runtime/assets/icons/mysvg3.svg",
+            "./your-extensions/widgets/use-assets/src/runtime/mysvg2.svg",
+            "./your-extensions/widgets/use-assets/src/runtime/small-image.png",
+            "./your-extensions/widgets/use-assets/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/use-expression/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/use-expression/dist/runtime/widget",
+          "names": [
+            "widgets/use-expression/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/use-expression/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/use-expression/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/use-expression/dist/setting/setting",
+          "names": [
+            "widgets/use-expression/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/use-expression/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/view-layers-toggle/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/view-layers-toggle/dist/runtime/widget",
+          "names": [
+            "widgets/view-layers-toggle/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/view-layers-toggle/src/runtime/translations/default.ts",
+            "./your-extensions/widgets/view-layers-toggle/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/view-layers-toggle/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/view-layers-toggle/dist/setting/setting",
+          "names": [
+            "widgets/view-layers-toggle/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/view-layers-toggle/src/setting/setting.tsx",
+            "./your-extensions/widgets/view-layers-toggle/src/setting/translations/default.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget",
+          "names": [
+            "widgets/web-component-widgets/use-calcite-components/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/use-calcite-components/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/use-coding-components/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/use-coding-components/dist/runtime/widget",
+          "names": [
+            "widgets/web-component-widgets/use-coding-components/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/use-coding-components/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/use-coding-components/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/use-coding-components/dist/setting/setting",
+          "names": [
+            "widgets/web-component-widgets/use-coding-components/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/use-coding-components/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/use-map-components/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/use-map-components/dist/runtime/widget",
+          "names": [
+            "widgets/web-component-widgets/use-map-components/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/use-map-components/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/use-map-components/dist/setting/setting": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/use-map-components/dist/setting/setting",
+          "names": [
+            "widgets/web-component-widgets/use-map-components/dist/setting/setting"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/use-map-components/src/setting/setting.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-component-widgets/web-component/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/web-component-widgets/web-component/dist/runtime/widget",
+          "names": [
+            "widgets/web-component-widgets/web-component/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-component-widgets/web-component/src/runtime/my-component.js",
+            "./your-extensions/widgets/web-component-widgets/web-component/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/web-worker/dist/runtime/widget": {
+      "chunks": [
+        {
+          "id": "widgets/web-worker/dist/runtime/widget",
+          "names": [
+            "widgets/web-worker/dist/runtime/widget"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/web-worker/src/runtime/widget.tsx"
+          ]
+        }
+      ]
+    },
+    "widgets/shared-code/entry1": {
+      "chunks": [
+        {
+          "id": "widgets/shared-code/entry1",
+          "names": [
+            "widgets/shared-code/entry1"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/shared-code/entry1.ts",
+            "./your-extensions/widgets/shared-code/lib/entry1/module1.ts",
+            "./your-extensions/widgets/shared-code/lib/entry1/module2.ts"
+          ]
+        }
+      ]
+    },
+    "widgets/shared-code/entry2": {
+      "chunks": [
+        {
+          "id": "widgets/shared-code/entry2",
+          "names": [
+            "widgets/shared-code/entry2"
+          ],
+          "modules": [
+            "./jimu-core/lib/set-public-path.ts",
+            "./your-extensions/widgets/shared-code/entry2.ts",
+            "./your-extensions/widgets/shared-code/lib/entry2/module1.ts",
+            "./your-extensions/widgets/shared-code/lib/entry2/module2.ts"
+          ]
+        }
+      ]
+    }
+  },
+  "chunks": [
+    {
+      "fileName": "widgets/chunks/share-code-widgets_share-code-chunk_common_my-module_ts.js",
+      "modules": [
+        "./your-extensions/widgets/share-code-widgets/share-code-chunk/common/my-module.ts",
+        "./your-extensions/widgets/share-code-widgets/share-code-chunk/common/fn.ts"
+      ],
+      "usedBy": [
+        "widgets/share-code-widgets/share-code-chunk/widget1/dist/runtime/widget",
+        "widgets/share-code-widgets/share-code-chunk/widget2/dist/runtime/widget"
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "outputPath": "C:\\Users\\Administrator.GARPAD\\Desktop\\arcgis-experience-builder-1.18\\client\\dist",
+  "publicPath": "",
+  "version": "5.98.0"
+}
